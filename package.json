@@ -1,0 +1,40 @@
+{
+  "name": "end-to-end-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hermes and OpenClaw skill plus a consent-first Next.js landing page starter. Account and site values are required inputs.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "template"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs",
+    "scripts",
+    "template"
+  ],
+  "keywords": [
+    "hermes",
+    "openclaw",
+    "skill",
+    "landing-page",
+    "consent",
+    "ecommerce",
+    "shopify"
+  ],
+  "scripts": {
+    "lint": "npm run lint -w end-to-end-landing-page-template",
+    "typecheck": "npm run typecheck -w end-to-end-landing-page-template",
+    "test": "npm run test -w end-to-end-landing-page-template",
+    "build": "npm run build -w end-to-end-landing-page-template",
+    "validate": "node scripts/validate-implementation.mjs template"
+  }
+}

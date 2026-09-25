@@ -1,0 +1,18 @@
+{
+  "customerId": "REQUIRED_OSANO_CUSTOMER_ID",
+  "configId": "REQUIRED_OSANO_CONFIG_ID",
+  "script": "https://cmp.osano.com/REQUIRED_OSANO_CUSTOMER_ID/REQUIRED_OSANO_CONFIG_ID/osano.js",
+  "categoryMap": {
+    "ESSENTIAL": "necessary",
+    "ANALYTICS": "analytics",
+    "MARKETING": "marketing",
+    "PERSONALIZATION": "preferences",
+    "OPT_OUT": "do-not-sell"
+  },
+  "notes": [
+    "Load this script before any other tag.",
+    "Map ACCEPT and DENY into the CmpAdapter. Do not treat a missing CMP as consent.",
+    "Turn on Global Privacy Control support in the Osano config for the account.",
+    "Replace both ids per site. This file is an example, not a live config."
+  ]
+}
