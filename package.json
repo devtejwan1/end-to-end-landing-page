@@ -36,5 +36,8 @@
     "test": "npm run test -w end-to-end-landing-page-template",
     "build": "npm run build -w end-to-end-landing-page-template",
     "validate": "node scripts/validate-implementation.mjs template"
+  },
+  "overrides": {
+    "postcss": "8.5.28"
   }
 }

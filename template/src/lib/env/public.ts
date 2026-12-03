@@ -7,7 +7,8 @@ const emptyToUndefined = (value: unknown) => {
   return value;
 };
 
-const optional = (schema: z.ZodTypeAny) => z.preprocess(emptyToUndefined, schema.optional());
+const optional = <T extends z.ZodTypeAny>(schema: T) =>
+  z.preprocess(emptyToUndefined, schema.optional());
 
 const PublicSchema = z.object({
   siteUrl: z.string().url().default("http://localhost:3000"),
