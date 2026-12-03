@@ -5,8 +5,12 @@ import { gateEvent } from "@/lib/marketing/gate";
 import { metaCapiPayload } from "@/lib/marketing/payloads";
 import { canonicalEventSchema } from "@/lib/marketing/schema";
 import { defaultConsent } from "@/lib/consent/state";
+import { isSameOriginRequest } from "@/lib/security/origin";
 
 export async function POST(request: Request) {
+  if (!isSameOriginRequest(request.headers)) {
+    return NextResponse.json({ status: "rejected", reason: "Cross-site requests are not accepted" }, { status: 403 });
+  }
   const body: unknown = await request.json().catch(() => null);
   if (!body || typeof body !== "object") {
     return NextResponse.json({ status: "rejected", reason: "JSON body is required" }, { status: 400 });
